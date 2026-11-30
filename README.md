@@ -88,6 +88,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | [3894-traffic-signal-color](https://github.com/Abhi7745-dev/DSA-practice/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/Abhi7745-dev/DSA-practice/tree/master/3895-count-digit-appearances) |
 | [3908-valid-digit-number](https://github.com/Abhi7745-dev/DSA-practice/tree/master/3908-valid-digit-number) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Abhi7745-dev/DSA-practice/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -264,6 +265,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Abhi7745-dev/DSA-practice/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abhi7745-dev/DSA-practice/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/Abhi7745-dev/DSA-practice/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## String
 |  |
 | ------- |
