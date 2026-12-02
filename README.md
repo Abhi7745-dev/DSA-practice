@@ -94,6 +94,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -127,6 +128,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | [0048-rotate-image](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0066-plus-one) |
@@ -383,6 +385,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/Abhi7745-dev/DSA-practice/tree/master/1433-check-if-a-string-can-break-another-string) |
