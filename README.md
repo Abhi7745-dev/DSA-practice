@@ -292,6 +292,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | [0018-4sum](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0042-trapping-rain-water) |
+| [0061-rotate-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0061-rotate-list) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0202-happy-number) |
@@ -479,6 +480,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0002-add-two-numbers) |
+| [0061-rotate-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0061-rotate-list) |
 | [0203-remove-linked-list-elements](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0203-remove-linked-list-elements) |
 | [0817-linked-list-components](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0817-linked-list-components) |
 | [1669-merge-in-between-linked-lists](https://github.com/Abhi7745-dev/DSA-practice/tree/master/1669-merge-in-between-linked-lists) |
