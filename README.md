@@ -302,6 +302,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | [0042-trapping-rain-water](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0061-rotate-list) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0142-linked-list-cycle-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0202-happy-number) |
 | [0844-backspace-string-compare](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0844-backspace-string-compare) |
@@ -349,6 +350,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0128-longest-consecutive-sequence) |
+| [0142-linked-list-cycle-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0202-happy-number) |
 | [0229-majority-element-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0229-majority-element-ii) |
@@ -447,6 +449,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0202-happy-number) |
 ## Stack
 |  |
@@ -494,6 +497,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | ------- |
 | [0002-add-two-numbers](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0002-add-two-numbers) |
 | [0061-rotate-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0061-rotate-list) |
+| [0142-linked-list-cycle-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0203-remove-linked-list-elements](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0203-remove-linked-list-elements) |
 | [0817-linked-list-components](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0817-linked-list-components) |
 | [1669-merge-in-between-linked-lists](https://github.com/Abhi7745-dev/DSA-practice/tree/master/1669-merge-in-between-linked-lists) |
