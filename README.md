@@ -304,6 +304,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | [0011-container-with-most-water](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0018-4sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0061-rotate-list) |
@@ -508,6 +509,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0061-rotate-list) |
 | [0142-linked-list-cycle-ii](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0142-linked-list-cycle-ii) |
 | [0203-remove-linked-list-elements](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0203-remove-linked-list-elements) |
