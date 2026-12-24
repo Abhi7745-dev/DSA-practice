@@ -31,6 +31,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | [0070-climbing-stairs](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0319-bulb-switcher) |
 | [0441-arranging-coins](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0509-fibonacci-number) |
@@ -392,6 +393,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/Abhi7745-dev/DSA-practice/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
