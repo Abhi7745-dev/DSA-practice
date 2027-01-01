@@ -223,6 +223,7 @@ This repository is a record of my learning journey, and I expect my solutions an
 | [0162-find-peak-element](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0704-binary-search) |
@@ -576,4 +577,8 @@ This repository is a record of my learning journey, and I expect my solutions an
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0692-top-k-frequent-words) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Abhi7745-dev/DSA-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
